@@ -6,7 +6,7 @@
 
 - [x] 個人的な話をみても、見なかったことにしてください。
 
-#### rails 8.0.0.1
+#### rails 8.0.1
 
 ```markdown
 Information for cause: ArgumentError (Passed nil to the :model argument, expect an object or false):
@@ -16,15 +16,15 @@ Information for cause: ArgumentError (Passed nil to the :model argument, expect 
 
 #### rails 8.0.1に向けて内部仕様の変更
 
-- 音楽(mp3)をアップロード&視聴、機能を削除しました。
+- [x] 音楽(mp3)をアップロード&視聴、機能を削除しました。
 
 ※ 7 ~ 8年前からプロジェクトの更新が止まっていました。
 
-- 禁止ワードでカスタムバリデーションを廃止しました。
+- [x] 非同期コメント機能、カスタムバリデーションで放送禁止NGワードに該当するものを投稿できないようにしました。
 
 ※ 画像、動画アップローダーが正常に動作しないためです。
 
-- 複数画像機能を削除しました。
+- [x] 複数画像機能を削除しました。
 
 ※ 使用回数が少なく不要なためです。
 
