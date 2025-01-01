@@ -1,5 +1,5 @@
 Welcome to the nyasocom_sun_pg_win [wiki](https://github.com/takkii/nyasocom_sun_pg_win/wiki/manual)!
 
-### コンピューターにソフトウェア設計は要らない
+### Computers don't need software design
 
-※ 私の思想です。あまり気にしなくて良いです。
+※ That's my opinion. Don't worry too much about it.
