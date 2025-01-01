@@ -1,3 +1,3 @@
 ```markdown
-Copyright © 2022 - 2024 Takayuki, Kamiyama.
+Copyright © 2022 - 2025 Takayuki Kamiyama
 ```
