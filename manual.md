@@ -6,7 +6,7 @@
 
 - [ ] VPS、登録中IPアドレス認証を顔認証のとき連携しyamlでIPアドレスを管理します。
 
-youtube動作検証動画、[コメントなし](https://youtu.be/id4uAcNVYAE?si=cO4-gXfu1JldsrL2
+youtube_登録IPアドレス認証動作検証結果: [コメントなし](https://youtu.be/id4uAcNVYAE?si=cO4-gXfu1JldsrL2
 )、[コメント付与](https://youtu.be/4IRrwJTsdBM?si=EvUiVtvUikLsJZEY)。
 
 ※ 移行前ログイン時、登録中IPアドレス認証とID＆パスワード認証の2段階です。
