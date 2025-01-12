@@ -15,7 +15,7 @@ youtube_登録IPアドレス認証動作検証結果: [コメントなし](https
 
 - [x] 登録中IPアドレス(IPv4_単数)でバリデーションをかけたため、QRコード認証を解除しました。
 
-- [x] 開発版、実装完了。複数ログイン不可、page_not_foundページ(簡易サーバ: [overdrive](https://github.com/takkii/overdrive)使用予定)へ変移します。
+- [x] 開発版、実装完了。複数ログイン不可、条件分岐falseの変移先、簡易サーバ: [overdrive](https://github.com/takkii/overdrive)、使用予定です。
 
 ※ 公開ページにバリデーションはかかってません。トップページは見られます。
 
