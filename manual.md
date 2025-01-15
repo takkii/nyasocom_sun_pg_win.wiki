@@ -23,29 +23,6 @@ youtube_登録IPアドレス認証動作検証結果: [コメントなし](https
 
 ※ 自動テストでログを記録します。更新履歴から、いつ破損したか検証できるようにします。
 
-#### rails 8.0.1
-
-```markdown
-Information for cause: ArgumentError (Passed nil to the :model argument, expect an object or false):
-```
-
-※ 対処済み、rails 8.0.1でコメント機能非同期動作確認！
-
-#### rails 8.0.1に向けて内部仕様の変更
-
-- [x] 音楽(mp3)をアップロード&視聴、機能を削除しました。
-
-※ 7 ~ 8年前からプロジェクトの更新が止まっていました。
-
-- [x] 非同期コメント機能、カスタムバリデーションで放送禁止NGワードに該当するものを投稿できないようにしました。
-
-※ 画像、動画アップローダーが正常に動作しないためです。
-
-- [x] 複数画像機能を削除しました。
-
-※ 使用回数が少なく不要なためです。
-
-
 ### 環境
 
 ```markdown
@@ -54,22 +31,10 @@ Information for cause: ArgumentError (Passed nil to the :model argument, expect 
 ・ Nginx
 ```
 
-#### 仕様
-
-- [x] マイページ機能を実装
-
-- [x] 記事を投稿時にユーザIDを割り振るようにしました。
-
-※ インポートした記事ではデフォルトの0を割り振ります。
-
-#### ログイン非表示
+#### ログイン
 
 | [ユーザ側](http://localhost/users/sign_in) | [管理者側](http://localhost/admins/sign_in) |
 | :----------------------------------------: | :-----------------------------------------: |
-
-※ ログイン後、google authenticatorなどで番号を発行し認証する。
-
-∟ current_user.idとログインユーザのidが一致しないときraiseを発生。
 
 #### Docker側
 
