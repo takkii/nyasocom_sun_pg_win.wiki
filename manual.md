@@ -2,11 +2,11 @@
 
 > 4バージョンリリース時、新規機能実装予定
 
-- [ ] 顔認証と登録中IPアドレス認証を併用するログインを検討中です。
+- [ ] 顔認証の仮実装を予定しています。設置するまで、お待ち下さい。
 
-※ 顔認証の実装を予定しています。コミット時期は未定です。
+※ 現在、IPアドレス認証のためnpm installを自動実行にしました。
 
-登録IPアドレス認証動作検証結果: [コメントなし](https://youtu.be/id4uAcNVYAE?si=cO4-gXfu1JldsrL2
+- [x] 登録IPアドレス認証動作検証結果: [コメントなし](https://youtu.be/id4uAcNVYAE?si=cO4-gXfu1JldsrL2
 )、[コメント付与](https://youtu.be/4IRrwJTsdBM?si=EvUiVtvUikLsJZEY)。
 
 ※ 移行前ログイン時、登録中IPアドレス認証とID＆パスワード認証の2段階です。
