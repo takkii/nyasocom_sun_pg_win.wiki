@@ -1,6 +1,6 @@
 ### にゃそこん参ぴーじーうぃんの仕様書、開発版。
 
-> 4バージョンリリース時、新規機能実装予定
+> 4バージョンリリース時、仕様変更！
 
 ```markdown
 Ruby on Rails(API Mode) ⇔ vue.js(FrontEnd) ⇔ Python3 + OpenCV(顔認識システム)
