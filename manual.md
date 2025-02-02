@@ -21,9 +21,7 @@ Ruby on Rails(API Mode) ⇔ vue.js(FrontEnd) ⇔ Python3 + OpenCV(顔認識シ�
 
 ※ 登録中IPアドレス認証とID＆パスワード認証の2段階、IPアドレス認証のためnpm installを自動実行にしました。
 
-- [x] 条件分岐falseの変移先、簡易サーバ: [overdrive](https://github.com/takkii/overdrive)、使用予定です。
-
-※ 公開ページにバリデーションはかかっていません。トップページは見られます。
+_公開ページにバリデーションはかかっていません。トップページは見られます。_
 
 #### テスト仕様
 
