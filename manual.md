@@ -8,12 +8,6 @@ Ruby on Rails(API Mode) ⇐ vue.js(FrontEnd) ⇔ Python3 + OpenCV(顔認識シ�
 
 ※ にゃそこん龍(4バージョン)、プロジェクトの構成を変え新規プロジェクトとして再構築します。
 
-#### 企画中
-
-- [ ] 顔認証の仮実装を予定しています。
-
-※ サンプルはあります。今後、機能の接合と動作チェックをします。
-
 #### 実装済
 
 - [x] 登録IPアドレス認証動作検証結果: [コメントなし](https://youtu.be/id4uAcNVYAE?si=cO4-gXfu1JldsrL2
