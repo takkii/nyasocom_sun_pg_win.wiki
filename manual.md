@@ -1,9 +1,9 @@
 ### にゃそこん参ぴーじーうぃんの仕様書、開発版。
 
-> 4バージョンリリース時、仕様変更！
+> 4バージョンリリース時、仕様
 
 ```markdown
-Ruby on Rails(API Mode) ⇐ vue.js(FrontEnd) ⇔ Python3 + OpenCV(顔認識システム)
+Ruby on Rails(API Mode) ⇐ vue.js(FrontEnd) | angular(FrontEnd) ⇔ Opencv.js(顔認識)
 ```
 
 ※ にゃそこん龍(4バージョン)、プロジェクトの構成を変え新規プロジェクトとして再構築します。
