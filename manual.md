@@ -27,4 +27,4 @@ Ruby on Rails(API Mode) ⇐ vue.js(FrontEnd) | angular(FrontEnd) ⇔ Opencv.js(�
 
 ※ 自動テストでログを記録します。更新履歴から、いつ破損したか検証できるようにします。
 
-> 更新履歴: 2025/02/06
+> 更新履歴: 2025/02/07
