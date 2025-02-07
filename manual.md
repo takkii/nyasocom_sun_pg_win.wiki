@@ -13,7 +13,7 @@ Ruby on Rails(API Mode) ⇐ vue.js(FrontEnd) ⇔ Python3 + OpenCV(顔認識シ�
 - [x] 登録IPアドレス認証動作検証結果: [コメントなし](https://youtu.be/id4uAcNVYAE?si=cO4-gXfu1JldsrL2
 )、[コメント付与](https://youtu.be/4IRrwJTsdBM?si=EvUiVtvUikLsJZEY)。
 
-※ 登録中IPアドレス認証とID＆パスワード認証の2段階、IPアドレス認証のためnpm installを自動実行にしました。
+※ 登録中IPアドレス認証とID＆パスワード認証の2段階、IPアドレス認証のためyarn installを自動実行にしました。
 
 - [x] 手動で正規表現を使いIPアドレスを比較するのを廃止しました。自動にて、IPアドレスを正規表現で比較します。
 
