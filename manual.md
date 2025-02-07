@@ -15,7 +15,7 @@ Ruby on Rails(API Mode) ⇐ vue.js(FrontEnd) ⇔ Python3 + OpenCV(顔認識シ�
 
 ※ ローカルIPアドレス認証とID＆パスワード認証の2段階認証を確立しました。
 
-→ IPアドレス認証側、yarn installを自動実行にしipライブラリのnpm security alertに対応しました。
+→ IPアドレス認証側、yarn installを自動実行に変更、ipライブラリのnpm security alertに対応しました。
 
 - [x] 手動で正規表現を使いIPアドレスを比較するのを廃止しました。自動にて、IPアドレスを正規表現で比較します。
 
