@@ -3,7 +3,7 @@
 > 4バージョンリリース時、仕様
 
 ```markdown
-Ruby on Rails(API Mode) ⇐ vue.js(FrontEnd) | angular(FrontEnd) ⇔ Opencv.js(顔認識)
+Ruby on Rails(API Mode) ⇐ angular(FrontEnd) ⇔ Opencv.js(顔認識)
 ```
 
 ※ にゃそこん龍(4バージョン)、プロジェクトの構成を変え新規プロジェクトとして再構築します。
