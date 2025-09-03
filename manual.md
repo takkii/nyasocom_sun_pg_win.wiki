@@ -15,7 +15,7 @@
 
 ※ 必要に応じて、手動でIPアドレスを追加もできますがセキュリティ上あまりおすすめしません。
 
-- [x] hyokaproject、顔認識システムとnyasocom_sun_pg_winと接合完了しました。
+- [x] hyokaproject、顔認識システムとnyasocom_sun_pg_winの接合完了しました。
 
 - [x] hyokaproject、起動していないときにスクレイピングをするとエラーを吐くのを確認しました。
 
