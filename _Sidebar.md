@@ -1,1 +1,1 @@
-_If you're going to talk big, be big._
+_竹馬の友を思い出す_
