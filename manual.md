@@ -7,7 +7,7 @@
 - [x] 登録IPアドレス認証動作検証結果: [コメントなし](https://youtu.be/id4uAcNVYAE?si=cO4-gXfu1JldsrL2
 )、[コメント付与](https://youtu.be/4IRrwJTsdBM?si=EvUiVtvUikLsJZEY)。
 
-- [x] 自動でIPアドレスを正規表現で比較します。挙動を修正しました。
+- [x] 自動でIPアドレスを正規表現で比較します。[テストコード](https://gist.github.com/takkii/991a3ff7f4ec128e8039714f6ba28a60)確認後、取り込みました。
 
 - [x] hyokaproject、顔認識システムとnyasocom_sun_pg_winの接合完了しました。
 
