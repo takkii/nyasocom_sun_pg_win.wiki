@@ -19,7 +19,7 @@ IPアドレス認証 & ID + パスワード認証 & 顔認識システムの3段
 
 - [x] 顔認識システム検証後、起動時にpass.txt内(TRUE)にマッチするか比較するようにしました。初期値は、Falseです。
 
-- [x] 顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/manual.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
+- [x] 顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
 
 _一見さんお断り、完全招待制にするセキュリティとしての認証を確立しました。_
 
