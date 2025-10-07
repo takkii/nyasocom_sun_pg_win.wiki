@@ -1,4 +1,4 @@
-### にゃそこん参ぴーじーうぃん(v3.2)の仕様と実装報告
+### にゃそこん参ぴーじーうぃん(v3.2)の実装報告
 
 > ローカル環境版、環境構築は[こちら](https://github.com/takkii/nyasocom_sun_pg_win/tree/main/wiki)。
 
