@@ -6,7 +6,7 @@
 
 IPアドレス認証 & ID + パスワード認証 & 顔認識システムの3段階認証を確立しました。
 
-#### 仕様と実装済み
+#### 実装済み
 
 - [x] 登録IPアドレス認証動作検証結果: [コメントなし](https://youtu.be/id4uAcNVYAE?si=cO4-gXfu1JldsrL2
 )、[コメント付与](https://youtu.be/4IRrwJTsdBM?si=EvUiVtvUikLsJZEY)。
