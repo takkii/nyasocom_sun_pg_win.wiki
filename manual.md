@@ -39,6 +39,14 @@ IPアドレス認証 & ID + パスワード認証 & 顔認識システムの3段
 
 - [x] 不要、該当するCSVファイルを削除しました。起動を妨げていた余計な文字を削除しました。
 
+- [x] Jetbrains製Rubymine、非商用ライセンスでこのプロジェクトを起動するとIPアドレス認証でミスマッチします。
+
+```ruby
+# app/controllers/application_controller.rb 19行目
+# before_action :validate_ipaddress # ※1
+```
+
+※ 該当機能をコメント化してください。RubyMine、顔認識システムのみで起動することを推奨します。
 
 #### テスト仕様
 
