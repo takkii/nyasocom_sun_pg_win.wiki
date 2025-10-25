@@ -56,6 +56,8 @@ rubyでスクレイピング処理をした後、PIDがpythonプロセスに残�
 
 ※ リファクタリングをしました。シンプルに呼び出せるように変更しました。
 
+- [x] 単体テスト、[検証](https://github.com/takkii/nyasocom_sun_pg_win/blob/main/unit/mini_test_match.rb)をしました。これからもTDDをします。
+
 #### テスト仕様
 
 - [x] テスト駆動開発、テストコードを書いて通らない機能を追加しません。
