@@ -35,7 +35,7 @@
 
 > 短絡ライブラリの処理を追加しプロセスが残らないようにしました。
 
-- [x] rubygems/grouse、[にゃそこんのツール](https://gist.github.com/takkii/80d54c5a9f4181fac054e358ab2b7862)をまとめました。使い方を合わせれば、どこでも動くはずです。
+- [x] rubygems/grouse、[にゃそこん用ツール](https://gist.github.com/takkii/80d54c5a9f4181fac054e358ab2b7862)をまとめました。使い方を合わせれば、どこでも動くはずです。
 
 - [x] 不要、該当するCSVファイルを削除しました。起動を妨げていた余計な文字を削除しました。
 
