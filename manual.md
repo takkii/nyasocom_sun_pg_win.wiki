@@ -23,7 +23,7 @@
 
 - [x] hyokaproject、❎文字が含まれているかいないか正規表現の処理で挙動を変え条件分岐することを確認しました。
 
-- [x] nyasocom_sun_pg_win、顔認識システムを起動時に走らせ精度評価を2回(golden-eagleと通常)行います。
+- [x] nyasocom_sun_pg_win、顔認識システムを起動時に走らせ精度評価を行います。
 
 - [x] 顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
 
