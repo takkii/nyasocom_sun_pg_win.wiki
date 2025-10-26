@@ -58,6 +58,13 @@ rubyでスクレイピング処理をした後、PIDがpythonプロセスに残�
 
 - [x] 単体テスト、[検証](https://github.com/takkii/nyasocom_sun_pg_win/blob/main/unit/mini_test_match.rb)をしました。これからもTDDをします。
 
+- [x] after_actionにcsrf_token_headerをセットしました。
+
+```ruby
+# app/controllers/application_controller.rb 
+after_action :set_csrf_token_header
+```
+
 #### テスト仕様
 
 - [x] テスト駆動開発、テストコードを書いて通らない機能を追加しません。
@@ -76,4 +83,4 @@ rubyでスクレイピング処理をした後、PIDがpythonプロセスに残�
 ※ ローカル環境で最適化しました。定期メンテナンスは、TDDをします。
 ```
 
-_更新履歴: 2025/10/25🔄_
+_更新履歴: 2025/10/26🔄_
