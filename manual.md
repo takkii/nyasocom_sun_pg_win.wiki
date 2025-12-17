@@ -65,6 +65,10 @@ rubyでスクレイピング処理をした後、PIDがpythonプロセスに残�
 after_action :set_csrf_token_header
 ```
 
+- [x] package.json、[types-server](https://github.com/takkii/typeserver)を追加しました。
+
+※ 依存ライブラリですがRESTful Serverを利用する機能は現状、実装していません。
+
 #### テスト仕様
 
 - [x] テスト駆動開発、テストコードを書いて通らない機能を追加しません。
@@ -83,4 +87,4 @@ after_action :set_csrf_token_header
 ※ ローカル環境で最適化しました。定期メンテナンスは、TDDをします。
 ```
 
-_更新履歴: 2025/10/26🔄_
+_更新履歴: 2025/12/17🔄_
