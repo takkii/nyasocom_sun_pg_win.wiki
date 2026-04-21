@@ -25,14 +25,6 @@
 
 - [x] リアルタイム顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
 
-- [x] 機能修正
-
-```markdown
-rubyでスクレイピング処理をした後、PIDがpythonプロセスに残る挙動を確認したので、
-
-短絡ライブラリの処理を追加しプロセスが残らないようにしました。
-```
-
 - [x] rubygems/grouse、[にゃそこん用ツール](https://gist.github.com/takkii/80d54c5a9f4181fac054e358ab2b7862)をまとめました。使い方を合わせれば、どこでも動くはずです。
 
 - [x] 不要、該当するCSVファイルを削除しました。起動を妨げていた余計な文字を削除しました。
