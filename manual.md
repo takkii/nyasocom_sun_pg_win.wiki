@@ -21,7 +21,7 @@
 
 - [x] hyokaproject、リアルタイム顔認識システムを確立しました。
 
-- [x] nyasocom_sun_pg_win、リアルタイム顔認識システム(hyokaproject)のログを使います。
+- [x] nyasocom_sun_pg_win、リアルタイム顔認識システムのログ(hyokaproject.log)を使います。
 
 - [x] リアルタイム顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
 
