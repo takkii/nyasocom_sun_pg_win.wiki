@@ -19,9 +19,9 @@
 
 - [x] 自動でIPアドレスを正規表現で比較します。[テストコード](https://gist.github.com/takkii/991a3ff7f4ec128e8039714f6ba28a60)確認後、取り込みました。
 
-- [x] hyokaproject、リアルタイム顔認識とnyasocom_sun_pg_winを接合して使います。
+- [x] hyokaproject、リアルタイム顔認識システムを確立しました。
 
-- [x] nyasocom_sun_pg_win、リアルタイム顔認識システムと共有して使います。
+- [x] nyasocom_sun_pg_win、リアルタイム顔認識システム(hyokaproject)のログを使います。
 
 - [x] 顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
 
