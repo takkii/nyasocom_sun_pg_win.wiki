@@ -23,7 +23,7 @@
 
 - [x] nyasocom_sun_pg_win、リアルタイム顔認識システム(hyokaproject)のログを使います。
 
-- [x] 顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
+- [x] リアルタイム顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
 
 - [x] 機能修正
 
