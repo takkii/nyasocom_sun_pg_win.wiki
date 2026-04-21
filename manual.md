@@ -8,10 +8,6 @@
 
 > ローカル環境版、環境構築は[こちら](https://github.com/takkii/nyasocom_sun_pg_win/tree/main/wiki)。
 
-<s>※ 定期メンテナンスを実施しています。更新は不定期で、多い日も少ない日も無い年月日もあります。</s>
-
-### ※ アーカイブ化を行います。これで、メンテナンスは終わりです。無期限の停止を行います。
-
 > IPアドレス認証 & ID + パスワード認証 & 顔認識システムの3段階認証を確立しました。
 
 #### 実装済み
@@ -21,15 +17,11 @@
 
 - [x] 自動でIPアドレスを正規表現で比較します。[テストコード](https://gist.github.com/takkii/991a3ff7f4ec128e8039714f6ba28a60)確認後、取り込みました。
 
-- [x] hyokaproject、顔認識システムとnyasocom_sun_pg_winの接合完了しました。
+- [x] hyokaproject、リアルタイム顔認識とnyasocom_sun_pg_winを接合して使います。
 
-- [x] hyokaproject、❎文字が含まれているかいないか正規表現の処理で挙動を変え条件分岐することを確認しました。
-
-- [x] nyasocom_sun_pg_win、顔認識システムを起動時に走らせ精度評価を行います。
+- [x] nyasocom_sun_pg_win、リアルタイム顔認識システムと共有して使います。
 
 - [x] 顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
-
-- [x] .env、バージョン情報とスクレイピング先を設定できるようにしました。手動で[設定](https://github.com/takkii/nyasocom_sun_pg_win/blob/main/wiki/ENV.md)してください。
 
 - [x] 機能修正
 
@@ -86,7 +78,7 @@ after_action :set_csrf_token_header
 
 現在、3段階認証でブログシステムが起動します。
 
-※ ローカル環境で最適化しました。新規機能追加は停止中です。
+※ ローカル環境で最適化しました。
 ```
 
-_更新履歴: 2025/12/25🔄_
+_更新履歴: 2026/04/21🔄_
