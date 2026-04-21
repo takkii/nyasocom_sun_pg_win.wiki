@@ -1,1 +1,1 @@
-_竹馬の友を思い出す_
+_Black Dragon in Summons 🐲_
