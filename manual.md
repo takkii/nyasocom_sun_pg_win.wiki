@@ -1,6 +1,10 @@
 ### にゃそこん参ぴーじーうぃん(v3.2)の進捗と報告
 
-- [ ] 現在: 2026/04/21 動作未検証❎️ → Windows/Rubyで動作確認できないため。
+- [x] 現在: 2026/04/22 動作検証⭕️ (Windows11 pro/Ruby-3.4.9)
+
+> Match word contain Takayuki in effect.txt
+
+_※ 認証時、コンソールに上記表示あり。_
 
 ```markdown
 過去に、Twitter/はてなブログ/facebook/Qiita/Zen.dev/レンタルサーバなどでSNS疲れを感じサービスの利用を止めました。
