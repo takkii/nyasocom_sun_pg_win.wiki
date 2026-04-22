@@ -4,7 +4,7 @@
 
 > Match word contain Takayuki in effect.txt
 
-_※ 認証時、コンソールに上記表示あり。_
+_※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 ```markdown
 過去に、Twitter/はてなブログ/facebook/Qiita/Zen.dev/レンタルサーバなどでSNS疲れを感じサービスの利用を止めました。
