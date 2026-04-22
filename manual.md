@@ -21,9 +21,9 @@
 
 - [x] hyokaproject、リアルタイム顔認識システムを確立しました。
 
-- [x] hyokaproject、ログ(hyokaproject.log)をgolden-eagle内UNIXシェル(meteor、flareなど)でeffect.txtを生成します。
+- [x] hyokaproject、顔認識後出力結果(hyokaproject.log)をgolden-eagle/bin(meteor、flareなど)でeffect.txtを生成します。
 
-- [x] nyasocom_sun_pg_win、リアルタイム顔認識システムのログをデータ加工後のeffect.txtを読み込みます。
+- [x] nyasocom_sun_pg_win、リアルタイム顔認識システムのeffect.txtを起動時に読み込みます。
 
 - [x] リアルタイム顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
 
