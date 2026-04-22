@@ -81,6 +81,16 @@ after_action :set_csrf_token_header
 
 _※ リンク先を参考に対応してください。_
 
+#### 実行時警告文を非表示
+
+```markdown
+# 環境変数に追加
+RUBYOPT
+-W:no-experimental -W:deprecated
+```
+
+※ 実行時、warning...は非表示になります。
+
 #### テスト仕様
 
 - [x] テスト駆動開発、テストコードを書いて通らない機能を追加しません。
