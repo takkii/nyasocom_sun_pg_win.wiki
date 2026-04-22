@@ -23,7 +23,7 @@
 
 - [x] hyokaproject、顔認識後の出力結果(hyokaproject.log)をgolden-eagle/bin(meteor、flareなど)でeffect.txtを生成します。
 
-- [x] nyasocom_sun_pg_win、リアルタイム顔認識システムのeffect.txtを起動時に指定した単語が含まれているかを検証します。
+- [x] nyasocom_sun_pg_win、リアルタイム顔認識システムのeffect.txtを起動時に指定した文字かどうかを検証します。
 
 - [x] リアルタイム顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
 
