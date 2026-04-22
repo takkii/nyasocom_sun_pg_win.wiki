@@ -79,6 +79,8 @@ after_action :set_csrf_token_header
 
 [Windows - unable to load dll - they are all there though #364](https://github.com/libvips/ruby-vips/discussions/364) | [build-win64-mxe](https://github.com/libvips/build-win64-mxe)
 
+_※ リンク先を参考に対応してください。_
+
 #### テスト仕様
 
 - [x] テスト駆動開発、テストコードを書いて通らない機能を追加しません。
