@@ -1,6 +1,6 @@
 ### にゃそこん参ぴーじーうぃん(v3.2)の進捗と報告
 
-- [x] 現在: 2026/04/22 動作検証⭕️ (Windows11 pro/Ruby-3.4.9)
+- [x] 現在: 2026/04/22 動作検証⭕️ (Windows11 pro/Ruby-3.4.9/pgroonga-version: 4.0.6)
 
 > Match word contain Takayuki in effect.txt
 
