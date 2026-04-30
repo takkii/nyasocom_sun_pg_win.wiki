@@ -27,7 +27,7 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] hyokaproject、顔認識後の出力結果(hyokaproject.log)をgolden-eagle/bin(meteor、flareなど)でeffect.txtを生成します。
 
-- [x] nyasocom_sun_pg_win、リアルタイム顔認識システムのeffect.txtを起動時に指定した文字かどうかを検証します。
+- [x] nyasocom_sun_pg_win、リアルタイム顔認識システムのeffect.txtを起動時に指定した文字を含んでいるかを検証します。
 
 - [x] リアルタイム顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
 
@@ -111,4 +111,4 @@ RUBYOPT
 
 > 注意事項: 本ソフトウェアは、無保証です。MITライセンスを守って下さい。
 
-_更新履歴: 2026/04/22🔄_
+_更新履歴: 2026/04/30🔄_
