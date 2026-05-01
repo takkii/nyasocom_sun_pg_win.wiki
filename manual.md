@@ -2,7 +2,7 @@
 
 - [x] 現在: 2026/04/22 動作検証⭕️ (Windows11 pro 25H2/Ruby-3.4.9/pgroonga-4.0.6)
 
-> Match word contain Takayuki in effect.txt
+> Match word contain Doe in effect.txt
 
 _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
@@ -24,6 +24,8 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 - [x] 自動でIPアドレスを正規表現で比較します。[テストコード](https://gist.github.com/takkii/991a3ff7f4ec128e8039714f6ba28a60)確認後、取り込みました。
 
 - [x] hyokaproject、リアルタイム顔認識システムを確立しました。
+
+- [x] hyokaproject、リアルタイム顔認識の相手(初期値)をTakayuki(私)からJohn Doe(名無しの権兵衛)に変更しました。
 
 - [x] hyokaproject、hyokaproject.logをgolden-eagle/bin/meteor、flareなどでeffect.txtを生成します。
 
