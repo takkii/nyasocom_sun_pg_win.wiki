@@ -31,9 +31,9 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] nyasocom_sun_pg_win、hyokaproject/effect.txtを読み込んで起動時に指定した文字を含んでいるかを検証します。
 
-- [x] リアルタイム顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れました。nyasocom_sun_pg_winに寄せて書きました。
+- [x] hyokaproject(リアルタイム顔認識システム)で[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れ、nyasocom_sun_pg_winに寄せて書きました。
 
-- [x] rubygems/grouse、[にゃそこん用ツール](https://gist.github.com/takkii/80d54c5a9f4181fac054e358ab2b7862)をまとめました。使い方を合わせれば、どこでも動くはずです。
+- [x] rubygems/grouse、[要件](https://gist.github.com/takkii/80d54c5a9f4181fac054e358ab2b7862)をまとめました。
 
 - [x] 不要、該当するCSVファイルを削除しました。起動を妨げていた余計な文字を削除しました。
 
@@ -111,6 +111,6 @@ RUBYOPT
 にゃそこん参ぴーじーうぃんは、ローカル環境に最適化しました。
 ```
 
-> 注意事項: 本ソフトウェアは、無保証です。MITライセンスを守って下さい。
+> 注意事項: このソフトウェアは、無保証です。MITライセンスを守って下さい。
 
-_更新履歴: 2026/05/01🔄_
+_更新履歴: 2026/05/02🔄_
