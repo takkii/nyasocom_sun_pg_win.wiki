@@ -25,7 +25,7 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] hyokaproject、リアルタイム顔認識システムを確立しました。
 
-- [x] hyokaproject、リアルタイム顔認識の相手(初期値)をTakayuki(私)からJohn Doe(名無しの権兵衛)に変更しました。
+- [x] hyokaproject、リアルタイム顔認識の相手(初期値)をTakayuki(私)からJohn Doe(名無しの権兵衛: 男性)に変更しました。
 
 - [x] hyokaproject、hyokaproject.logをgolden-eagle/bin/meteor、flareなどでeffect.txtを生成します。
 
