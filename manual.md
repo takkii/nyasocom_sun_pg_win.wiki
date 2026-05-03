@@ -26,7 +26,7 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] hyokaproject、hyokaproject.logをgolden-eagle/bin/meteor、flareなどでeffect.txtを生成します。
 
-- [x] hyokaproject/effect.txt、読み込んで起動時に指定した文字を含んでいるかを検証する機能をグラウスに取り込みました。
+- [x] hyokaproject/effect.txt、起動時に指定した文字を含んでいるかを検証する機能をグラウスに取り込みました。
 
 - [x] hyokaproject(リアルタイム顔認識システム)で[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れ、nyasocom_sun_pg_winに寄せて書きました。
 
