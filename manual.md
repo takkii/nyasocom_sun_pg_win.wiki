@@ -18,7 +18,9 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 #### 実装済み
 
-- [x] グラウスより、サーキットブレーカー(配線用遮断器)を設置しました。
+- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、サーキットブレーカー(配線用遮断器)を関数として追加しました。
+
+※ にゃそこん参ぴーじーうぃんでRubyGems/[grouse](https://rubygems.org/gems/grouse)版サーキットブレーカーは、組み込まれていて意識する必要はありません。
 
 - [x] hyokaproject、リアルタイム顔認識システムを確立しました。
 
