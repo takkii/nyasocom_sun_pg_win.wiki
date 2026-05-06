@@ -18,13 +18,11 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 #### 実装済み
 
-- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、
+- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、サーキットブレーカー(器具名: 配線用遮断器)を関数として追加しました。
 
-サーキットブレーカー(配線用遮断器: 電気器具)を関数として追加しました。
+※ パープルヘイズでRubyGems/[grouse](https://rubygems.org/gems/grouse)版サーキットブレーカーは、組み込まれていて意識する必要はありません。
 
-※ パープルヘイズでRubyGems/[grouse](https://rubygems.org/gems/grouse)版サーキットブレーカーは、
-
-組み込まれていて意識する必要はありません。私は、第2種電気工事士を所持しています。
+なるべく[文献](https://github.com/takkii/grouse/wiki/manual)に近く動作を見込めるようにしました。私は、第2種電気工事士を所持していて電気器具の知識があります。
 
 - [x] hyokaproject、リアルタイム顔認識システムを確立しました。
 
@@ -107,4 +105,4 @@ RUBYOPT
 
 > 注意事項: このソフトウェアは、無保証です。MITライセンスを守って下さい。
 
-_更新履歴: 2026/05/06🔄_
+_更新履歴: 2026/05/07🔄_
