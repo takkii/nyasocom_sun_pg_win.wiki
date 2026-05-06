@@ -14,15 +14,17 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 > ローカル環境版、環境構築は[こちら](https://github.com/takkii/nyasocom_sun_pg_win/tree/main/wiki)。
 
-> サーキットブレーカーの設置 & ID + パスワード認証 & リアルタイム顔認識の3段階認証を確立しました。
+> サーキットブレーカーの設置 & ID + パスワード認証 & リアルタイム顔認識システムの3段階認証を確立しました。
 
 #### 実装済み
 
-- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、サーキットブレーカー(配線用遮断器)を関数として追加しました。
+- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、
 
-※ にゃそこん参ぴーじーうぃんでRubyGems/[grouse](https://rubygems.org/gems/grouse)版サーキットブレーカーは、
+サーキットブレーカー(配線用遮断器: 電気器具)を関数として追加しました。
 
-組み込まれていて意識する必要はありません。あと、第2種電気工事士を持っているので電気器具の知識はあります。
+※ パープルヘイズでRubyGems/[grouse](https://rubygems.org/gems/grouse)版サーキットブレーカーは、
+
+組み込まれていて意識する必要はありません。私は、第2種電気工事士を所持しています。
 
 - [x] hyokaproject、リアルタイム顔認識システムを確立しました。
 
