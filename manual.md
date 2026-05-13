@@ -24,9 +24,7 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 ※ パープルヘイズでRubyGems/[grouse](https://rubygems.org/gems/grouse)版サーキットブレーカーは、適宜配置されていて意識する必要はありません。
 
-なるべく[文献](https://github.com/takkii/grouse/wiki/manual)のように[体裁](https://github.com/takkii/grouse/blob/main/lib/grouse.rb#L58)を整えました。
-
-私は、第2種電気工事士を所持していてサーキットブレーカー(電気設備)の知識があります。
+なるべく[文献](https://github.com/takkii/grouse/wiki/manual)のように[体裁](https://github.com/takkii/grouse/blob/main/lib/grouse.rb#L58)を整えました。私は、第2種電気工事士を所持していて電気設備の知識があります。
 
 - [x] hyokaproject、リアルタイム顔認識システムを確立しました。
 
