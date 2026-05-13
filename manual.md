@@ -14,15 +14,17 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 > ローカル環境版、環境構築は[こちら](https://github.com/takkii/nyasocom_sun_pg_win/tree/main/wiki)。
 
-> サーキットブレーカーの設置 & ID + パスワード認証 & リアルタイム顔認識システムの3段階認証を確立しました。
+> IPアドレス認証 & ID + パスワード認証 & リアルタイム顔認識システムの3段階認証をログイン時に行います。
 
 #### 実装済み
 
+- [x] IPアドレス認証を再度、使用することにしました。
+
 - [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、サーキットブレーカー(器具名: 配線用遮断器)を関数として追加しました。
 
-※ パープルヘイズでRubyGems/[grouse](https://rubygems.org/gems/grouse)版サーキットブレーカーは、組み込まれていて意識する必要はありません。
+※ パープルヘイズでRubyGems/[grouse](https://rubygems.org/gems/grouse)版サーキットブレーカーは、適宜配置されていて意識する必要はありません。
 
-なるべく[文献](https://github.com/takkii/grouse/wiki/manual)のように[体裁](https://github.com/takkii/grouse/blob/main/lib/grouse.rb#L58)を整え動作を見込めるようにしました。
+なるべく[文献](https://github.com/takkii/grouse/wiki/manual)のように[体裁](https://github.com/takkii/grouse/blob/main/lib/grouse.rb#L58)を整えました。
 
 私は、第2種電気工事士を所持していてサーキットブレーカー(電気設備)の知識があります。
 
@@ -100,11 +102,13 @@ RUBYOPT
 ```markdown
 フリーランサーだった頃(7年間程)でWebシステムを制作していました。
 
+案件のための動作検証先であり、ブログシステムの基盤でした。
+
 「にゃそこん参ぴーじーるんが」と「にゃそこん参ぴーじーうぃん」の2種類です。
 
-ローカル版の名称は、パープルヘイズに名前が変更になりました。
+ローカル版の名称は、パープルヘイズに名前を変更しました。
 ```
 
 > 注意事項: このソフトウェアは、無保証です。MITライセンスを守って下さい。
 
-_更新履歴: 2026/05/07🔄_
+_更新履歴: 2026/05/14🔄_
