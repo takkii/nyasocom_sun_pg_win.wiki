@@ -12,7 +12,7 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 それで、個人的に作業日報を書きたいと思いローカル環境に特化したブログシステムを作り始めたのがきっかけです。
 ```
 
-> ローカル環境版、環境構築は[こちら](https://github.com/takkii/nyasocom_sun_pg_win/tree/main/wiki)。
+> ローカル環境版、環境構築は[こちら](https://github.com/takkii/purplehaze/tree/main/wiki)。
 
 > IPアドレス認証 & ID + パスワード認証 & リアルタイム顔認識システムの3段階認証をログイン時に行います。
 
