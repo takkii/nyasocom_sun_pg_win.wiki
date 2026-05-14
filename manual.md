@@ -16,9 +16,9 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 > IPアドレス認証 & ID + パスワード認証 & リアルタイム顔認識システムの3段階認証をログイン時に行います。
 
-#### 実装済み
+#### 実装済みの仕様書
 
-- [x] IPアドレス認証を再度、使用することにしました。
+- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、登録IPアドレス認証を再び使用することにしました。
 
 - [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、サーキットブレーカー(器具名: 配線用遮断器)を関数として追加しました。
 
@@ -34,7 +34,7 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] hyokaproject/effect.txt、起動時に指定した文字を含んでいるかを検証する機能をRubyGems/[grouse](https://rubygems.org/gems/grouse)に取り込みました。
 
-- [x] hyokaproject(リアルタイム顔認識システム)で[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れ、nyasocom_sun_pg_winに寄せて書きました。
+- [x] hyokaproject(リアルタイム顔認識システム)で[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れ、purplehazeに寄せて書きました。
 
 - [x] rubygems/grouse、[要件](https://gist.github.com/takkii/80d54c5a9f4181fac054e358ab2b7862)をまとめました。
 
@@ -42,11 +42,11 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] 定期メンテナンス、TDDでMiniTest(単体、結合)/Rspec(CI用)を併用しテストをします。
 
-- [x] TDDの結果、にゃそこん参ぴーじーうぃん側でグラウスのライブラリを呼び出すことにしました。
+- [x] TDDの結果、パープルヘイズ🚬でグラウス🐦️のライブラリを呼び出すことにしました。
 
-※ リファクタリングをしました。シンプルに呼び出せるように変更しました。
+※ リファクタリング、簡略的に呼び出せるように変更しました。
 
-- [x] 単体テスト、[検証](https://github.com/takkii/nyasocom_sun_pg_win/blob/main/unit/mini_test_match.rb)をしました。これからもTDDをします。
+- [x] 単体テスト、[検証](https://github.com/takkii/nyasocom_sun_pg_win/blob/main/unit/mini_test_match.rb)をしました。
 
 - [x] after_actionにcsrf_token_headerをセットしました。
 
@@ -57,7 +57,7 @@ after_action :set_csrf_token_header
 
 - [x] package.json、[jn-server](https://www.npmjs.com/package/jn-server)を追加しました。
 
-※ 依存ライブラリですが「JSON RESTful Server」を利用する機能は実装を検討していません。
+_※ 依存ライブラリですが「JSON RESTful Server」を利用する機能は実装を検討していません。_
 
 #### 指定されたモジュールが見つかりません。
 
@@ -77,7 +77,7 @@ after_action :set_csrf_token_header
 
 _※ リンク先を参考に対応してください。_
 
-#### 実行時警告文を非表示
+#### 実行時警告文を非表示します。
 
 ```markdown
 # 環境変数に追加
