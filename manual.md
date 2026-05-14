@@ -18,6 +18,8 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 #### 実装済みの仕様書
 
+- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、[要件](https://gist.github.com/takkii/80d54c5a9f4181fac054e358ab2b7862)をまとめました。
+
 - [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、effect.txtを読み込み正規表現で検証後に認証する機能を使用します、機能統合済✔️
 
 - [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、登録IPアドレス認証動作検証結果: [コメントなし](https://youtu.be/id4uAcNVYAE?si=cO4-gXfu1JldsrL2)、[コメント付与](https://youtu.be/4IRrwJTsdBM?si=EvUiVtvUikLsJZEY)、機能統合済✔️
@@ -28,15 +30,13 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 なるべく[文献](https://github.com/takkii/grouse/wiki/manual)のように[体裁](https://github.com/takkii/grouse/blob/main/lib/grouse.rb#L58)を整えました。私は、第2種電気工事士を所持しているので電気設備の知識があります。
 
+- [x] hyokaproject、リアルタイム顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れ、purplehazeに寄せて書きました。
+
 - [x] hyokaproject、リアルタイム顔認識システムの仕組みを確立しました。
 
 - [x] hyokaproject、リアルタイム顔認識の対象をTakayuki(私)からJohn Doe(名無しの権兵衛: 男性)に変更しました。
 
 - [x] hyokaproject、hyokaproject.logをgolden-eagle/bin/meteor、flareなどでeffect.txtを生成します。
-
-- [x] hyokaproject、リアルタイム顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れ、purplehazeに寄せて書きました。
-
-- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、[要件](https://gist.github.com/takkii/80d54c5a9f4181fac054e358ab2b7862)をまとめました。
 
 - [x] after_actionにcsrf_token_headerをセットしました。
 
