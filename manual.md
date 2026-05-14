@@ -65,7 +65,7 @@ after_action :set_csrf_token_header
 
 [Windows - unable to load dll - they are all there though #364](https://github.com/libvips/ruby-vips/discussions/364) | [build-win64-mxe](https://github.com/libvips/build-win64-mxe)
 
-_※ リンク先を参考に対応してください。_
+> ※ リンク先を参考に対応してください。
 
 #### 実行時警告文を非表示します。
 
@@ -75,7 +75,7 @@ RUBYOPT
 -W:no-experimental -W:deprecated
 ```
 
-※ 実行時、warningは非表示になります。
+> ※ 実行時、warningは非表示になります。
 
 #### テスト仕様
 
@@ -83,7 +83,7 @@ RUBYOPT
 
 - [x] 現在、CIを止めています。
 
-_※ 停止: 2025/09/02_
+> ※ 停止: 2025/09/02
 
 #### 元フリーランサーとパープルヘイズの関係🚬
 
