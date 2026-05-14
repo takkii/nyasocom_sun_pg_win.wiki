@@ -47,7 +47,7 @@ after_action :set_csrf_token_header
 
 - [x] package.json、[jn-server](https://www.npmjs.com/package/jn-server)を追加しました。
 
-_※ 依存ライブラリですが「JSON RESTful Server」を利用する機能は実装を検討していません。_
+> ※ 依存ライブラリですが「JSON RESTful Server」を利用する機能は実装を検討していません。
 
 #### 指定されたモジュールが見つかりません。
 
