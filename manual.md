@@ -26,9 +26,9 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、サーキットブレーカー(器具名: 配線用遮断器)を関数として追加しました。
 
-※ パープルヘイズでRubyGems/[grouse](https://rubygems.org/gems/grouse)版サーキットブレーカーは、適宜配置されていて意識する必要はありません。
+- パープルヘイズでRubyGems/[grouse](https://rubygems.org/gems/grouse)版サーキットブレーカーは、適宜配置されていて意識する必要はありません。
 
-なるべく[文献](https://github.com/takkii/grouse/wiki/manual)のように[体裁](https://github.com/takkii/grouse/blob/main/lib/grouse.rb#L58)を整えました。私は、第2種電気工事士を所持しているので電気設備の知識があります。
+- なるべく[文献](https://github.com/takkii/grouse/wiki/manual)のように[体裁](https://github.com/takkii/grouse/blob/main/lib/grouse.rb#L58)を整えました。私は、第2種電気工事士を所持しているので電気設備の知識があります。
 
 - [x] hyokaproject、リアルタイム顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れ、purplehazeに寄せて書きました。
 
