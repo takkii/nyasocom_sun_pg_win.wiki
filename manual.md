@@ -36,7 +36,7 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] hyokaproject、リアルタイム顔認識システムで[説明文](https://github.com/takkii/hyokaproject/blob/main/wiki/README.md)を入れ、purplehazeに寄せて書きました。
 
-- [x] rubygems/grouse、[要件](https://gist.github.com/takkii/80d54c5a9f4181fac054e358ab2b7862)をまとめました。
+- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、[要件](https://gist.github.com/takkii/80d54c5a9f4181fac054e358ab2b7862)をまとめました。
 
 - [x] after_actionにcsrf_token_headerをセットしました。
 
