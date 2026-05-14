@@ -38,13 +38,6 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] hyokaproject、hyokaproject.logをgolden-eagle/bin/meteor、flareなどでeffect.txtを生成します。
 
-- [x] after_actionにcsrf_token_headerをセットしました。
-
-```ruby
-# app/controllers/application_controller.rb 
-after_action :set_csrf_token_header
-```
-
 - [x] package.json、[jn-server](https://www.npmjs.com/package/jn-server)を追加しました。
 
 > ※ 依存ライブラリですが「JSON RESTful Server」を利用する機能は実装を検討していません。
