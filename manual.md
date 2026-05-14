@@ -20,9 +20,9 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、[要件](https://gist.github.com/takkii/80d54c5a9f4181fac054e358ab2b7862)をまとめました。
 
-- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、effect.txtを読み込み正規表現で検証後に認証する機能を使用します、機能統合済✔️
+- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、effect.txtを読み込み正規表現で検証後に認証する機能を使用します。
 
-- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、登録IPアドレス認証動作検証結果: [コメントなし](https://youtu.be/id4uAcNVYAE?si=cO4-gXfu1JldsrL2)、[コメント付与](https://youtu.be/4IRrwJTsdBM?si=EvUiVtvUikLsJZEY)、機能統合済✔️
+- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、登録IPアドレス認証動作検証結果: [コメントなし](https://youtu.be/id4uAcNVYAE?si=cO4-gXfu1JldsrL2)、[コメント付与](https://youtu.be/4IRrwJTsdBM?si=EvUiVtvUikLsJZEY)、動画はサンプルです。
 
 - [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、サーキットブレーカー(器具名: 配線用遮断器)を関数として追加しました。
 
@@ -99,4 +99,4 @@ RUBYOPT
 
 > 注意事項: このソフトウェアは、無保証です。MITライセンスを守って下さい。
 
-_更新履歴: 2026/05/14🔄_
+_更新履歴: 2026/05/15🔄_
