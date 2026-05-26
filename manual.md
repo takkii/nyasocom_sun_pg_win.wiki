@@ -40,7 +40,7 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] package.json、[jn-server](https://www.npmjs.com/package/jn-server)を追加しました。
 
-> ※ 依存ライブラリですが「JSON RESTful Server」を利用する機能は実装を検討していません。
+- [x] [広告塔](https://github.com/takkii/newworld)ボタンを追加しました。パープルヘイズとは別にnewworldも[起動](https://github.com/takkii/newworld/tree/main/wiki)してください。
 
 #### 指定されたモジュールが見つかりません。
 
@@ -94,4 +94,4 @@ RUBYOPT
 
 > 注意事項: このソフトウェアは、無保証です。MITライセンスを守って下さい。
 
-_更新履歴: 2026/05/15🔄_
+_更新履歴: 2026/05/26🔄_
