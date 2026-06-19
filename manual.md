@@ -42,6 +42,8 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] [広告塔](https://github.com/takkii/newworld)ボタンを追加しました。パープルヘイズとは別にnewworldも[起動](https://github.com/takkii/newworld/tree/main/wiki)してください。
 
+- [x] ブラッシュアップとリファクタリングをしました。
+
 #### 指定されたモジュールが見つかりません。
 
 ```markdown
