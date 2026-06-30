@@ -42,9 +42,11 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] [広告塔](https://github.com/takkii/newworld)ボタンを追加しました。パープルヘイズとは別にnewworldも[起動](https://github.com/takkii/newworld/tree/main/wiki)してください。
 
-- [x] パープル・ヘイズのアイコンに変更しました。他、リファクタリングしました。
+- [x] パープル・ヘイズのアイコンに変更しました。(元さば缶イラスト)
 
 - [x] Docker/nginxを廃止、minitest/minitest-runnerを廃止、rspecを最新に対応しました。
+
+- [x] パープル・ヘイズ内グラウス、機能別単体テストを文字列型としてパスしました。✅️
 
 #### 指定されたモジュールが見つかりません。
 
