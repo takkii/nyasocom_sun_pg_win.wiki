@@ -84,7 +84,32 @@ RUBYOPT
 
 - [x] 現在、CIを止めています。
 
-> ※ 停止: 2025/09/02
+_※ 停止: 2025/09/02_
+
+> rspec
+
+```markdown
+String typeof Grouse.
+  koyomi, should to be kind of String
+  gem_version, should to be a kind of String
+  version, should to be an instance of String
+  udp_socket, should to be instance of String
+  list_socket, should to be a String
+  eq_socket, should to be an String
+
+String
+  should to be kind of String
+  should to be a kind of String
+  should to be an instance of String
+  should to be instance of String
+  should to be a String
+  should to be an String
+
+Finished in 4.85 seconds (files took 23.85 seconds to load)
+12 examples, 0 failures
+```
+
+_※ 最小限の単体テストを書きました。ネットワーク接続が切れたときfailuresになります。_
 
 #### 元フリーランサーとパープルヘイズの関係🚬
 
@@ -102,4 +127,4 @@ RUBYOPT
 
 > 注意事項: このソフトウェアは、無保証です。MITライセンスを守って下さい。
 
-_更新履歴: 2026/07/01🔄_
+_更新履歴: 2026/07/02🔄_
