@@ -109,11 +109,14 @@ String
   should to be a String
   should to be an String
 
-Finished in 4.85 seconds (files took 23.85 seconds to load)
-12 examples, 0 failures
+Allow to Failure, return nil.
+  Caution, Do not connect to two-way communication.
+
+Finished in 3.16 seconds (files took 10.15 seconds to load)
+13 examples, 0 failures
 ```
 
-_※ 最小限のテストを書きました。ネットワーク接続が切れたときfailuresになります。_
+_※ 最小のテストを書きました。_
 
 #### 元フリーランサーとパープルヘイズの関係🚬
 
