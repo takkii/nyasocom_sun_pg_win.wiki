@@ -92,7 +92,7 @@ _※ 停止: 2025/09/02_
 
 > rspec
 
-```markdown
+```ruby
 String typeof Grouse.
   koyomi, should to be kind of String
   gem_version, should to be a kind of String
