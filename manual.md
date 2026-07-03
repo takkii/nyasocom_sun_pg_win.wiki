@@ -56,7 +56,7 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] 「情報の流れが一方向か、双方向か」を検証するため新規ユーザが作れないテストを書きました。✅️
 
-[電気通信事業の届出](https://shinsei.e-gov.go.jp/recept/procedure/lists/procedureInformation?gtaTetCd=145181GA00001) | [電気通信事業参入・変更手続の案内](https://www.soumu.go.jp/menu_seisaku/ictseisaku/denkitsushin_suishin/tetsuzuki/index.html) | 一方向なので不要 [確認: 2026/07/03]✅️。
+[電気通信事業の届出](https://shinsei.e-gov.go.jp/recept/procedure/lists/procedureInformation?gtaTetCd=145181GA00001) | [電気通信事業参入・変更手続の案内](https://www.soumu.go.jp/menu_seisaku/ictseisaku/denkitsushin_suishin/tetsuzuki/index.html) | 一方向なので不要 [確認: 2026/07/03]。✅️
 
 #### 指定されたモジュールが見つかりません。
 
@@ -120,7 +120,7 @@ Finished in 3.16 seconds (files took 10.15 seconds to load)
 13 examples, 0 failures
 ```
 
-_※ 最小テスト、failureを許可し新規ユーザ作成ができないことを確認しました。_
+_※ 最小テスト、Failureを許可し新規ユーザ作成ができないことを確認しました。_
 
 #### 元フリーランサーとパープルヘイズの関係🚬
 
