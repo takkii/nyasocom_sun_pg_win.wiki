@@ -54,9 +54,9 @@ _※ ✅️認証完了時、コンソールに上記英字の表示あり。_
 
 - [x] 各依存ライブラリ、初期バージョンから最新に対応しました。✅️
 
-- [x] 「情報の流れが一方通行か、双方向か」を検証するため新規ユーザが作れないテストを書きました。✅️
+- [x] 「情報の流れが一方向か、双方向か」を検証するため新規ユーザが作れないテストを書きました。✅️
 
-※ [「SNSを作るなら届出が必要？」意外と知られていない電気通信事業の話](https://tora-no-maki.com/permit/4559/)
+[電気通信事業の届出](https://shinsei.e-gov.go.jp/recept/procedure/lists/procedureInformation?gtaTetCd=145181GA00001) | [電気通信事業参入・変更手続の案内](https://www.soumu.go.jp/menu_seisaku/ictseisaku/denkitsushin_suishin/tetsuzuki/index.html) | 一方向なので不要 (2026/07/03、現在)。
 
 #### 指定されたモジュールが見つかりません。
 
@@ -120,7 +120,7 @@ Finished in 3.16 seconds (files took 10.15 seconds to load)
 13 examples, 0 failures
 ```
 
-_※ 最小のテストを書きました。新規ユーザ作成ができないことを確認しました。_
+_※ 最小テスト、failureを許可し新規ユーザ作成ができないことを確認しました。_
 
 #### 元フリーランサーとパープルヘイズの関係🚬
 
