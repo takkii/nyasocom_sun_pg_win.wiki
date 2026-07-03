@@ -1,3 +1,3 @@
-### Welcome to purplehaze🚬, Wiki is [here](https://github.com/takkii/purplehaze/wiki/manual).
+### Welcome to purplehaze🚬.
 
 _※ [Wiki](https://github.com/takkii/purplehaze/wiki/manual) is japanese language.🗾/🗽_
